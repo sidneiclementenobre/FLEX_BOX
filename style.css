@@ -1,0 +1,36 @@
+.flex-container {
+    border: solid;
+    display: flex;
+}
+
+/* flex-container é uma tag "caixa", um container
+   display: flex só funciona se a tag for um container
+   display: flex deixa a caixa pai flexivel alinhando os itens um ao lado do outro.
+*/
+.flex-container div {
+    border: solid;
+    margin: 5px;
+    padding: 10px;
+    background-color: hotpink;
+}
+
+/* tag caixa pai */
+.direction {
+    border: solid;
+    background-color: green;
+    display: flex;
+
+    /* flex-direction - direção dos itens */
+    flex-direction: row-reverse;
+    /* column - ficaram em coluna, um acima do outro. */
+    /* column-reverse - em coluna, porem de baixo para cima ao /contrario*/
+    /* row - itens em linha, da esquerda para a direita */
+    /* row-reverse em linha, da direita para esquerda */
+}
+
+/* tag itens */
+.direction div {
+    border: solid;
+    margin: 5px;
+    background-color: gold;
+}
